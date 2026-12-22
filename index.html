@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TickerShark</title>
+<meta name="description" content="TickerShark puts a live 3D globe of world events, insider trades from SEC filings, Shark Sonar AI research for your trade ideas, the Next Big Fish Radar for early supply squeezes, and a high-impact news calendar in one app. First week free.">
+<meta property="og:type" content="website"><meta property="og:title" content="TickerShark: Swim smart"><meta property="og:description" content="A live globe of market-moving events, insider trades, Shark Sonar AI research, the Next Big Fish Radar and a high-impact news calendar. Join the launch list for a free first week."><meta property="og:image" content="https://tickershark.online/og.png"><meta property="og:url" content="https://tickershark.online/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070b22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='28' fill='url(%23g)'/%3E%3Cpath d='M30 98C40 64 58 36 84 16C80 46 86 74 100 98Z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b22;--bg2:#0d1438;--card:#131c4a;--line:#2b3b86;--ink:#eef2ff;--mut:#a9b6e3;--blue:#3b7bff;--cyan:#45c8ff;--gold:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.05;margin:0}
+a{color:#8fc4ff}html{scroll-padding-top:72px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:16px;border:0;font:800 16px Inter,sans-serif;text-decoration:none;cursor:pointer;color:#fff;background:var(--blue);box-shadow:0 7px 0 #1d3fa8;transition:transform .12s}
+.btn:active{transform:translateY(5px);box-shadow:0 2px 0 #1d3fa8}.btn.alt{background:#1a2660;box-shadow:0 7px 0 #0c1438;border:1px solid #2f43a0}.btn.gold{background:var(--gold);color:#0a1030;box-shadow:0 7px 0 #b48a00}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>(function(){var n=navigator;if(n.globalPrivacyControl||n.doNotTrack=='1'||window.doNotTrack=='1')return;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','885387321822864');fbq('track','PageView');!function(w,d){if(!w.rdt){var p=w.rdt=function(){p.sendEvent?p.sendEvent.apply(p,arguments):p.callQueue.push(arguments)};p.callQueue=[];var t=d.createElement('script');t.src='https://www.redditstatic.com/ads/pixel.js';t.async=!0;var s=d.getElementsByTagName('script')[0];s.parentNode.insertBefore(t,s)}}(window,document);rdt('init','a2_k6jwzplrq06v');rdt('track','PageVisit');!function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=['page','track','identify','instances','debug','on','off','once','ready','alias','group','enableCookie','disableCookie','holdConsent','revokeConsent','grantConsent'];ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e};ttq.load=function(e,n){var r='https://analytics.tiktok.com/i18n/pixel/events.js',o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=d.createElement('script');n.type='text/javascript',n.async=!0,n.src=r+'?sdkid='+e+'&lib='+t;e=d.getElementsByTagName('script')[0];e.parentNode.insertBefore(n,e)};ttq.load('DCJ5323C77U4IA1QCK40');ttq.page()}(window,document,'ttq');})();</script>
+</head>
+<body>
+
+<style>
+nav.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px clamp(16px,4vw,48px);background:linear-gradient(#070b22e6,#070b2200)}
+nav.top .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 22px 'Space Grotesk',sans-serif}
+nav.top .brand img{width:34px;height:34px;object-fit:contain}
+nav.top .links{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+nav.top .links a,nav.top .links button{color:#c9d4f5;text-decoration:none;font:600 15px Inter,sans-serif;padding:10px 12px;border-radius:12px;background:none;border:0;cursor:pointer}
+@media(max-width:720px){nav.top .links .opt{display:none}}
+</style>
+<nav class="top" aria-label="Main">
+  <a class="brand" href="#top"><img src="img/fin.png" alt="">TickerShark</a>
+  <div class="links">
+    <a class="opt" href="#features">Features</a>
+    <a class="opt" href="#calendar">Calendar</a>
+    <a class="opt" href="#faq">FAQ</a>
+    <button type="button" class="opt" data-open="support">Support</button>
+    <button type="button" class="opt" data-open="privacy">Privacy</button>
+    <a class="btn" href="#join" style="min-height:44px;padding:0 16px">Notify me</a>
+  </div>
+</nav>
+
+<style>
+#story{position:relative;height:700vh}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;perspective:1600px;background:radial-gradient(60% 55% at 50% 55%,#16246a 0%,#0a1030 55%,#070b22 100%)}
+.floor{position:absolute;left:-30%;right:-30%;bottom:-18vh;height:60vh;transform:rotateX(70deg);transform-origin:50% 100%;background-image:linear-gradient(#45b6ff38 2px,transparent 2px),linear-gradient(90deg,#45b6ff38 2px,transparent 2px);background-size:80px 80px;mask-image:linear-gradient(transparent,#000 40%)}
+.word{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font:700 clamp(80px,17vw,280px)/.85 'Space Grotesk',sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px #3b55c4;opacity:.55;transition:opacity .4s}
+.shadow{position:absolute;left:50%;top:50%;width:260px;height:40px;margin:300px 0 0 -130px;border-radius:50%;background:radial-gradient(#000a,#0000 70%);filter:blur(6px)}
+.rig{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.phone{position:absolute;left:-150px;top:-310px;width:300px;height:620px;transform-style:preserve-3d;cursor:grab;touch-action:pan-y}
+.phone.drag{cursor:grabbing}
+.sl{position:absolute;inset:0;border-radius:52px;background:#1b2550}
+.sl.edge{background:linear-gradient(90deg,#3a4a8a,#10183c 30%,#26346e 70%,#0d1436)}
+.face{position:absolute;inset:0;border-radius:52px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{background:#03050f;padding:11px;box-shadow:inset 0 0 0 2px #4a5aa0}
+.front img{display:block;width:100%;height:100%;object-fit:cover;border-radius:42px}
+.front .glare{position:absolute;inset:11px;border-radius:42px;background:linear-gradient(115deg,#fff3 0%,#fff0 35%,#fff0 70%,#fff1 100%);pointer-events:none}
+.back{transform:rotateY(180deg);background:linear-gradient(160deg,#1f3fb0,#0c1a5c 60%,#081241);box-shadow:inset 0 0 0 2px #4a6ae0;display:flex;align-items:center;justify-content:center}
+.back img{width:120px;opacity:.95}
+.cam{position:absolute;left:22px;top:22px;width:110px;height:110px;border-radius:30px;background:#0a123a;box-shadow:inset 0 0 0 2px #3a55c0,0 4px 10px #0006}
+.cam i{position:absolute;width:38px;height:38px;border-radius:50%;background:radial-gradient(#3b4b8a 20%,#05081a 60%);box-shadow:0 0 0 4px #1a2660}
+.hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:13px;color:var(--mut);background:#0d1438cc;border:1px solid var(--line);padding:8px 14px;border-radius:999px}
+.chap{position:relative;height:100vh;display:flex;align-items:center;padding:90px clamp(16px,6vw,96px) 40px;pointer-events:none}
+#top{margin-top:-100vh}
+.copy{pointer-events:auto;max-width:480px;display:flex;flex-direction:column;gap:16px}
+.chap.r{justify-content:flex-end}
+.tag{align-self:flex-start;font-size:14px;font-weight:700;color:#9fd2ff;background:#131c4acc;border:1px solid var(--line);padding:7px 13px;border-radius:999px}
+.copy h1{font-size:clamp(56px,8vw,104px);letter-spacing:-.03em;text-shadow:0 4px 0 #1d3fa8,0 8px 0 #142c7a,0 20px 40px #0008}
+.copy h1 span{color:var(--cyan)}
+.copy h2{font-size:clamp(40px,5vw,64px);letter-spacing:-.02em;text-shadow:0 4px 0 #1d3fa8}
+.copy p{margin:0;font-size:17px;color:#c9d2f2}
+.offer{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:#131c4ae6;border:1px solid var(--line);box-shadow:0 7px 0 #0c1438}
+.free{font:700 26px 'Space Grotesk',sans-serif;color:#0a1030;background:var(--gold);padding:4px 12px;border-radius:12px;box-shadow:0 5px 0 #b48a00}
+.offer span:last-child{flex:1 1 220px;font-size:15px}
+.rows{display:flex;flex-direction:column;gap:10px}
+.row{padding:12px 14px;border-radius:14px;background:#131c4ae6;border:1px solid var(--line);box-shadow:0 5px 0 #0c1438}
+.row b{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#fff}
+.row em{font-style:normal;font-size:11px;font-weight:800;padding:3px 7px;border-radius:7px;color:#0a1030;background:var(--c,#38d07a)}
+.row small{display:block;font-size:13px;color:var(--mut)}
+@media(max-width:820px){
+ .chap,.chap.r{align-items:flex-end;justify-content:center;padding-bottom:28px}
+ .copy{max-width:560px;background:#070b22d9;border:1px solid var(--line);border-radius:22px;padding:18px;backdrop-filter:blur(6px)}
+ .copy .rows,.copy .lead{display:none}
+ .word{top:30%}
+}
+</style>
+<section id="story" aria-label="TickerShark features">
+  <div class="stage" id="stage">
+    <div class="floor"></div>
+    <div class="word" id="word" aria-hidden="true">SWIM SMART</div>
+    <div class="shadow" id="shadow"></div>
+    <div class="rig" id="rig">
+      <div class="phone" id="phone" role="img" aria-label="3D TickerShark phone. Drag to spin it.">
+        <div class="face back"><div class="cam"><i style="left:12px;top:12px"></i><i style="left:60px;top:12px"></i><i style="left:12px;top:60px"></i></div><img src="img/fin.png" alt=""></div>
+        <div class="face front"><img id="screen" src="img/earth.jpg" alt=""><div class="glare"></div></div>
+      </div>
+    </div>
+    <div class="hint" id="hint">Scroll to explore · drag the phone to spin it</div>
+  </div>
+
+  <div class="chap" id="top"><span id="home"></span>
+    <div class="copy">
+      <span class="tag">Shark Earth · Insider Sharks · Shark Sonar · Next Big Fish · News</span>
+      <h1>Swim<br><span>smart.</span></h1>
+      <p class="lead">See what could move markets before it does. Spin a live 3D globe of world events, follow insider trades from SEC filings, pitch your own trade ideas to the new Shark Sonar research engine, spot the next supply squeezes with the Next Big Fish Radar, and plan around the high-impact news calendar.</p>
+      <div class="offer"><span class="free">FREE</span><span>first week, then $19.99 a month. Exclusive launch deal when you join the list</span></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#join">Notify me and get a free week</a><a class="btn alt" href="#features">See how it works</a></div>
+      <p style="font-size:14px;color:var(--mut)">Coming soon to iPhone and Android</p>
+    </div>
+  </div>
+  <div class="chap" id="features"><span id="demo"></span>
+    <div class="copy">
+      <span class="tag">Everything in one wake</span>
+      <h2>Shark Earth</h2>
+      <p>A live 3D globe of news, conflicts, chokepoints and supply hubs. Go full screen and tap any pin for the market impact.</p>
+      <p style="font-size:14px;color:var(--mut)">Screens show a snapshot of real data from Dec 2–12, 2026.</p>
+    </div>
+  </div>
+  <div class="chap r">
+    <div class="copy">
+      <span class="tag">Insider Sharks</span>
+      <h2>Insider Sharks</h2>
+      <p>Insider buys and sells from public SEC filings. Search any ticker or name and watch it for alerts.</p>
+      <div class="rows">
+        <div class="row"><b>GLXY · $2.0M <em>BUY</em></b><small>Galaxy Digital · CEO entity · Dec 7 · 202,000 shares</small></div>
+        <div class="row"><b>TEAM · $669K <em>BUY</em></b><small>Atlassian · CEO and co-founder · Dec 3 · 4,800 shares</small></div>
+        <div class="row"><b>FUN · $1.8M <em>BUY</em></b><small>Director · Dec 4 · 155,000 shares · open-market purchase</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="chap">
+    <div class="copy">
+      <span class="tag">Next Big Fish</span>
+      <h2>Next Big Fish</h2>
+      <p>An innovative Radar that spots the next supply squeezes, plus established trade ideas and emerging industries to research.</p>
+      <div class="rows">
+        <div class="row"><b>Grid transformer lead times <em style="--c:#ffd23f">RADAR</em></b><small>Data-center power demand may be outrunning transformer factories. Horizon: 1 to 2 years · example</small></div>
+        <div class="row"><b>Advanced nuclear (SMRs) <em style="--c:#45c8ff">EARLY</em></b><small>Power demand from data centers is lifting interest. Risk: long regulatory timelines.</small></div>
+        <div class="row"><b>Space infrastructure <em>GROWTH</em></b><small>Cheaper launches open up satellites and lunar services. Risk: capital intensive.</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="chap r">
+    <div class="copy">
+      <span class="tag">New feature · Shark Sonar</span>
+      <h2>Shark Sonar <span style="font-size:.45em;vertical-align:middle;padding:4px 10px;border-radius:99px;background:#22d3ee;color:#062033;letter-spacing:.04em">NEW</span></h2>
+      <p>A market optimised, perpetual learning search engine. Pitch any trade idea and Sonar researches the evidence for and against it from SEC filings, market news and the web, with every source linked.</p>
+      <div class="rows">
+        <div class="row"><b>Both sides, every time <em style="--c:#45c8ff">RESEARCH</em></b><small>Evidence for, evidence against, what to watch and what is still unknown. Never a buy or sell call.</small></div>
+        <div class="row"><b>Perpetual learning <em style="--c:#22d3ee">ALWAYS ON</em></b><small>Ideas join a shared library and are re-checked when new filings or news mention them.</small></div>
+        <div class="row"><b>Community library <em style="--c:#ffd23f">TOP IDEAS</em></b><small>Browse and upvote the ideas other sharks are researching. Ideas are shared anonymously.</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="chap">
+    <div class="copy">
+      <span class="tag">News</span>
+      <h2>News</h2>
+      <p>Headlines tagged by impact, plus a calendar of the high-impact events ahead.</p>
+      <div class="rows">
+        <div class="row"><b>ECB and BoE decisions <em style="--c:#ff8a96">HIGH</em></b><small>Thu Dec 17 · 7:00 am ET</small></div>
+        <div class="row"><b>BoJ and triple witching <em style="--c:#ff8a96">HIGH</em></b><small>Fri Dec 18</small></div>
+        <div class="row"><b>Inflation still running above target <em style="--c:#ff8a96">ECONOMY · BEARISH</em></b></div>
+        <div class="row"><b>November jobs report was weak <em style="--c:#ffd23f">ECONOMY · MIXED</em></b></div>
+      </div>
+    </div>
+  </div>
+  <div class="chap" style="justify-content:center;text-align:center">
+    <div class="copy" style="align-items:center;margin-top:52vh">
+      <h2>All five, one app.</h2>
+      <a class="btn gold" href="#join">Get your free week</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.band{padding:90px 0;position:relative}
+.ticker{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.q{flex:1 1 170px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 0 #0c1438}
+.q span{display:block;font-size:13px;font-weight:700;color:var(--mut)}.q strong{font:700 22px 'Space Grotesk',sans-serif}.q em{display:block;font-style:normal;font-weight:700;font-size:14px}
+.h2{font-size:clamp(40px,5vw,64px);letter-spacing:-.02em;text-shadow:0 4px 0 #1d3fa8}
+.h2 span{color:var(--cyan)}
+</style>
+<section class="band" style="padding:40px 0;background:var(--bg)" aria-label="Market levels">
+  <div class="wrap"><div class="ticker" id="ticker"></div><p style="margin:10px 0 0;font-size:13px;color:var(--mut)">Dec 7 close</p></div>
+</section>
+
+<style>
+.cal{display:flex;flex-wrap:wrap;gap:44px;align-items:flex-start}
+.ev{width:100%;display:flex;gap:16px;align-items:flex-start;text-align:left;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 0 #0c1438;color:var(--ink);font:inherit;cursor:pointer;margin-bottom:14px}
+.day{flex:0 0 66px;height:70px;border-radius:14px;background:#eef2ff;color:#0a1030;box-shadow:0 6px 0 #9aa8d6;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 28px/1 'Space Grotesk',sans-serif}
+.day small{font:800 12px Inter,sans-serif;color:#c42a36}
+.ev b{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:18px}
+.ev b i{font-style:normal;font-size:11px;font-weight:800;padding:4px 8px;border-radius:8px;background:#ff5d6c;color:#1a0508;height:fit-content}
+.ev .t{font-size:14px;color:var(--mut)}.ev .more{display:none;margin-top:6px;font-size:15px;color:#dfe6ff}.ev[aria-expanded=true] .more{display:block}
+.more strong{color:var(--gold)}
+</style>
+<section class="band" id="calendar" style="background:var(--bg2)">
+  <div class="wrap cal">
+    <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:14px">
+      <h2 class="h2">Know what <span>moves markets</span></h2>
+      <p style="margin:0;color:var(--mut);font-size:17px">The high-impact events coming up. Tap one to read what to watch.</p>
+    </div>
+    <div style="flex:2 1 520px" id="events"></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:34px}
+.step{padding:26px;border-radius:24px;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 0 #0c1438;display:flex;flex-direction:column;gap:10px}
+.step .n{width:62px;height:62px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:700 30px 'Space Grotesk',sans-serif}
+.step h3{font-size:24px;margin-top:6px}.step p{margin:0;color:#c3cdf0}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2 class="h2">How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="n" style="background:var(--blue);box-shadow:0 8px 0 #1d3fa8">1</span><h3>See the world</h3><p>Spin the globe to see conflicts, shipping chokepoints and news by place, with a plain note on why it matters for markets.</p></div>
+      <div class="step"><span class="n" style="background:var(--cyan);color:#0a1030;box-shadow:0 8px 0 #1f7fb0">2</span><h3>Spot the signal</h3><p>See what insiders are buying and selling, spot the next supply squeezes with the Radar, and browse established trade ideas in Next Big Fish. Watch any ticker or name and get an alert on their next trade.</p></div>
+      <div class="step"><span class="n" style="background:var(--gold);color:#0a1030;box-shadow:0 8px 0 #b48a00">3</span><h3>Plan around events</h3><p>Use the calendar to know when the Fed, inflation data and central banks land.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.join{display:flex;flex-wrap:wrap;gap:34px;align-items:center;padding:clamp(24px,4vw,44px);border-radius:32px;background:#1a2b7a;border:2px solid #3b55c4;box-shadow:0 14px 0 #0e1850,0 40px 70px #0007}
+.join img{flex:0 1 200px;width:200px;max-width:40%;filter:drop-shadow(0 24px 24px #0008)}
+.join form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.join label{flex:1 1 260px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.join input{height:56px;padding:0 16px;border-radius:14px;border:2px solid #3b55c4;background:#0a1030;color:#fff;font:16px Inter,sans-serif}
+.fine{margin:0;font-size:13px;color:#c3cdf0}
+</style>
+<section class="band" id="join"><span id="free"></span>
+  <div class="wrap">
+    <div class="join">
+      <img src="img/trader.png" alt="A blocky trader in a navy hoodie and shark shades holding a phone">
+      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:14px">
+        <h2 style="font-size:clamp(34px,4vw,52px)">Join the list, swim free for a week</h2>
+        <p style="margin:0;font-size:17px">Sign up to be notified when TickerShark launches and your first week is on us.</p>
+        <div class="offer" style="background:#0d1438"><span class="free">FREE</span><span>first week, then $19.99 a month. Exclusive launch deal when you join the list</span></div>
+        <form id="form" class="wl" name="launch-list" method="POST" novalidate>
+          <input type="hidden" name="form-name" value="launch-list"><input type="hidden" name="utm"><input type="hidden" name="ref">
+          <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <label for="email">Email address<input id="email" name="email" type="email" inputmode="email" required placeholder="you@example.com" autocomplete="email"></label>
+          <button class="btn gold" type="submit">Notify me and get a free week</button>
+        </form>
+        <p class="fine" id="formMsg" role="status">We only use your email to tell you about launch and apply your free first week. Unsubscribe any time.</p>
+        <p class="fine">Then $19.99 a month, billed through the App Store. Cancel any time. Refer a friend inside the app and earn another free month when they subscribe. One free month per person, and offer terms may change before launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:30px}
+.faq div{padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 0 #0c1438}
+.faq h3{font:700 18px Inter,sans-serif;margin-bottom:8px}.faq p{margin:0;color:#c3cdf0;font-size:15px}
+</style>
+<section class="band" id="faq" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="h2">Questions</h2>
+    <div class="faq">
+      <div><h3>Is TickerShark financial advice?</h3><p>No. TickerShark is for education and discussion only. Nothing in the app is a recommendation to buy or sell any security. Investing involves risk, including loss of principal.</p></div>
+      <div><h3>Where does the data come from?</h3><p>Insider trades come from public SEC Form 4 filings. News, calendar dates and market levels come from third-party sources and may be delayed or change.</p></div>
+      <div><h3>What is Shark Earth?</h3><p>A live 3D globe that shows news, conflicts, trade chokepoints, supply hubs and central banks as pins. Go full screen, tap a pin, and get a short note on why it could matter for markets. Only recent events are shown: anything without an update in two weeks drops off.</p></div>
+      <div><h3>Whose portfolios can I track?</h3><p>Company insiders (executives, directors and large holders) from SEC Form 4 filings. Each trade links to its source filing. Filings can arrive late or contain errors, and an insider trade does not mean anything improper happened.</p></div>
+      <div><h3>Can I follow a ticker or a person?</h3><p>Yes. Tap the search button or any ticker or name in the feed to open its page, with their trades, news, Radar ideas and calendar events in one place. Tap Watch to get an alert when they trade, and use the Watching filter to see only them.</p></div>
+      <div><h3>How do I delete my data?</h3><p>Open the ⓘ menu in the app and choose Delete my data, or email us and we will complete the request within 30 days.</p></div>
+    </div>
+    <p style="margin-top:28px"><button class="btn alt" type="button" data-open="support">Visit support</button></p>
+  </div>
+</section>
+
+<style>
+footer{padding:50px 0 60px;border-top:1px solid #1c2763}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer button,footer a{background:none;border:0;color:#8fc4ff;font:600 15px Inter,sans-serif;padding:10px 12px;cursor:pointer;text-decoration:none}
+</style>
+<footer>
+  <div class="wrap">
+    <div style="display:flex;align-items:center;gap:12px"><img src="img/shark.png" alt="" style="width:110px"><b style="font:700 20px 'Space Grotesk',sans-serif">TickerShark</b></div>
+    <nav aria-label="Footer"><a href="#top">Home</a><button type="button" data-open="privacy">Privacy</button><button type="button" data-open="support">Support</button></nav>
+    <p style="flex:1 1 100%;margin:0;font-size:13px;color:var(--mut)">© 2026 TickerShark. TickerShark is for education and discussion only and is not financial advice. Investing involves risk, including loss of principal.</p>
+  </div>
+</footer>
+
+<style>
+dialog{width:min(860px,94vw);max-height:88vh;padding:0;border:1px solid var(--line);border-radius:24px;background:var(--bg2);color:var(--ink);box-shadow:0 30px 80px #000a}
+dialog::backdrop{background:#03050fcc}
+.dlg{padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:14px}
+.dlg h2{font-size:34px}.dlg h3{font:700 19px Inter,sans-serif;margin-top:8px}.dlg p,.dlg li{margin:0;color:#c9d2f2;font-size:15px}.dlg ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.x{position:sticky;top:0;align-self:flex-end;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:#fff;font-size:22px;cursor:pointer}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:#fff;font:700 14px Inter,sans-serif;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--blue);border-color:#7fb0ff}
+.sq{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+</style>
+<dialog id="support" aria-label="Support">
+  <div class="dlg">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <h2>Support</h2>
+    <p>We usually reply within 2 business days.</p>
+    <p style="font:700 22px 'Space Grotesk',sans-serif;color:#fff">team@tickershark.online</p>
+    <p>Include your device model, app version and a short description.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="mailto:team@tickershark.online">Email us</a><button class="btn alt" type="button" id="copyEmail">Copy email</button></div>
+    <div class="tabs" id="tabs"></div>
+    <div id="sqs" style="display:flex;flex-direction:column;gap:12px"></div>
+    <div class="sq" style="background:#2a1030;border-color:#7a2a4c"><h3 style="margin:0 0 6px">Report a legal or safety concern</h3><p>For data errors, copyright notices or urgent safety issues, email team@tickershark.online with the subject line “Urgent” and a link or description of the content.</p></div>
+  </div>
+</dialog>
+<dialog id="privacy" aria-label="Privacy Policy">
+  <div class="dlg">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <h2>Privacy Policy</h2>
+    <p style="color:#9fd2ff;font-weight:700">Last updated: December 17, 2026</p>
+    <p>This policy explains what TickerShark (“we”, “us”) collects when you use the TickerShark app and website, and the choices you have.</p>
+    <h3>What we collect</h3>
+    <ul><li><b>Your choices in the app:</b> your display name, items you pin, and your settings.</li><li><b>Account details:</b> if you create an account, the sign-in details you provide: an email address and a salted password hash, or the private identifier (and, if you share them, name and email) from Sign in with Apple or Google. You can also use the app as a guest.</li><li><b>Alert settings:</b> if you turn on alerts, a random device identifier, a push notification token (Apple or Google Firebase), and your alert choices, so we can send the alerts you asked for.</li><li><b>Basic technical data:</b> app version, device type and crash information, used to keep the app working.</li></ul>
+    <p>We do not collect your precise location, contacts or photo library, and we do not use advertising identifiers.</p>
+    <h3>How we use it</h3>
+    <ul><li>To run the app and keep your settings and pins.</li><li>To send the notifications you choose.</li><li>To prevent abuse and keep the service secure.</li><li>To fix bugs and improve the app, including from anonymous usage counts (see below).</li><li>To respond to support requests.</li></ul>
+    <h3>Artificial intelligence</h3><p>Next Big Fish Radar ideas are generated with an AI model that reads public news, filings and commodity data. It does not receive your personal data or your account details. AI output can be wrong or out of date, is shown with its sources, and is not financial advice. AI does not make decisions about you or your account.</p>
+    <h3>Service providers</h3><p>We use: Apple (Sign in with Apple, App Store billing, push notifications), Google (Sign in with Google, Google Play billing, Firebase Cloud Messaging for Android push), our hosting and storage provider, and an AI provider for the Radar scanner as described above. Our website and launch list are hosted by Netlify, and our launch emails (the sign-up confirmation and the launch announcement) are sent using MailerLite. You can unsubscribe from any email with one click. Our website uses the Meta Pixel to measure our Facebook and Instagram ads (see Tracking and ads).</p>
+    <h3>Anonymous usage statistics</h3><p>To learn which screens are useful and where people get stuck, the app sends anonymous event counts to our own server, such as “preview finished”, “paywall viewed” or “subscription started”, together with your platform (for example iPhone or Android) and the day. These counts are not linked to your account, device, IP address or any identifier, and we cannot tell who they came from. We do not use cookies, advertising identifiers, or third-party analytics or advertising tools for this.</p><p>You can turn this off at any time in the app under Settings, Privacy and data. The app also respects the Global Privacy Control and Do Not Track signals. Because the counts are anonymous, they cannot be matched to or deleted for one person. Our legal basis, where that applies, is our legitimate interest in understanding and improving the app.</p>
+    <h3>Tracking and ads</h3><p>We do not sell your personal data and do not show third-party ads. The app does not track you across other companies’ apps or websites, and does not use Apple’s App Tracking Transparency prompt because it does no cross-app tracking.</p><p><b>Our website:</b> we advertise TickerShark on Facebook, Instagram, Reddit and TikTok. To see which ads work, tickershark.online uses the Meta Pixel, the Reddit Pixel and the TikTok Pixel. They tell Meta, Reddit and TikTok when someone visits the site and when someone joins the launch list (we do not send them your email address). Each company may use cookies and combine this with information it already has about you, under its own privacy policy (<a href="https://www.facebook.com/privacy/policy/">Meta</a>, <a href="https://www.reddit.com/policies/privacy-policy">Reddit</a>, <a href="https://www.tiktok.com/legal/privacy-policy">TikTok</a>), to measure and improve ads. None of the pixels load if your browser sends a Global Privacy Control or Do Not Track signal, and you can manage ad preferences in your Facebook, Instagram, Reddit or TikTok settings.</p>
+    <h3>Sharing</h3><p>We do not publish your information to other users. We use service providers for hosting, storage, crash reporting and delivering notifications (such as Apple’s push notification service), and they may only process data on our instructions. We may disclose information if the law requires it or to protect people’s safety.</p>
+    <h3>Notifications</h3><p>TickerShark can send alerts for high-impact economic events, notable insider trades. They are optional: the app asks for permission before sending device notifications, each type can be switched off in Alert settings, and you can change this at any time in your device settings. Alerts are informational, may be delayed or missed, and are not financial advice. We do not use notifications for advertising. Deleting your data removes your device identifier, push token and alert choices from our servers.</p>
+    <h3>Launch list and referrals</h3><p>If you join the launch list we collect your email address to tell you when TickerShark is available and to apply your free first week. We do not use it for anything else, we do not sell it, and every email has an unsubscribe link. If you use a referral, we store the referral code and whether it led to a subscription so we can award free months. You can ask us to remove your email at any time. We also record which ad or link brought you to the site (the utm tags in the address, and the referring website), so we know which ads work.</p>
+    <h3>Subscriptions and billing</h3><p>Subscriptions are bought and billed through the Apple App Store or Google Play. We never see your card or payment details. We receive only a signed purchase record from the store (subscription status, product and renewal date). Manage or cancel any time in your Apple ID or Google Play subscription settings; cancelling inside the app takes you to the store to finish. Deleting your account does not cancel a store subscription.</p>
+    <h3>Market data and news</h3><p>Insider trade information comes from public SEC filings, and news, calendar and market figures come from third-party sources. The Shark Earth map places news and world events using the places named in public news sources and public earthquake data, and shows summaries of conflicts and their possible market effects; it does not use your location. Data is refreshed regularly while the app is open and may be delayed or incomplete. TickerShark does not trade for you and does not hold your money.</p>
+    <h3>Retention and deletion</h3><p>We keep your account data while your account is active. You can delete your account and data in the app (Settings, Account details, Delete account), or request deletion without the app on our support page or by emailing team@tickershark.online. If you used Sign in with Apple, we also revoke the link to your Apple account. We delete or anonymize your data within 30 days, except where we must keep records by law or to prevent abuse.</p>
+    <h3>Your rights</h3><p>Depending on where you live, you may have the right to access, correct, export or delete your personal data, or to object to certain uses. Contact us to make a request.</p>
+    <h3>Children</h3><p>TickerShark is for people aged 17 and over. We do not knowingly collect data from anyone younger. If you believe a child has used the app, contact us and we will remove the data.</p>
+    <h3>Security</h3><p>We use encryption in transit and access controls to protect your data. No system is perfectly secure, so we cannot guarantee absolute security.</p>
+    <h3>Transfers and changes</h3><p>Your data may be processed in other countries, with safeguards where required. If we make material changes, we will update the date above and notify you in the app.</p>
+    <h3>Contact</h3><p>TickerShark<br>team@tickershark.online</p><p>TickerShark is for education and discussion only and is not financial, investment, tax or legal advice.</p>
+  </div>
+</dialog>
+
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// ---- ticker ----
+const T = [['S&P 500', '7,222.54', '▼1.02%'], ['Nasdaq', '23,826.04', '▼1.49%'], ['Dow', '50,420.61', '▼0.67%'], ['Russell 2000', '2,725.26', '▼1.72%'], ['VIX', '23.26', '▲7.34%']];
+$('#ticker').innerHTML = T.map(([n, l, m]) => `<div class="q"><span>${esc(n)}</span><strong>${esc(l)}</strong><em style="color:${m[0] === '▲' ? '#38d07a' : '#ff8a96'}">${esc(m)}</em></div>`).join('');
+
+// ---- calendar ----
+const E = [
+  ['15', 'US PPI inflation (November)', '8:30 am ET', 'Producer prices show cost pressures before they reach consumers.', 'read it together with CPI to judge the inflation trend.'],
+  ['16', 'US retail sales (November)', '8:30 am ET', 'A read on consumer spending before the holidays.', 'strong sales would support the case for higher rates.'],
+  ['17', 'ECB and Bank of England decisions', 'BoE 7:00 am ET · ECB 8:15 am ET', 'Two central banks decide on the same day.', 'guidance for 2027 and the BoE vote split.'],
+  ['18', 'Bank of Japan and triple witching', 'BoJ time to be confirmed', 'The BoJ ends its meeting, and options and futures expire together.', 'bigger swings into the US close.'],
+  ['23', 'US PCE inflation', 'Time to be confirmed', 'The Fed’s preferred inflation gauge.', 'the last reading was the highest annual PCE in five months.'],
+  ['30', 'FOMC minutes (December meeting)', '2:00 pm ET', 'Detailed notes from the December Fed meeting.', 'how divided officials were about the size and pace of hikes.'],
+];
+$('#events').innerHTML = E.map(([d, t, tm, a, w], i) => `<button type="button" class="ev" aria-expanded="${i === 0}"><span class="day">${d}<small>Dec</small></span><span style="flex:1"><b>${esc(t)} <i>HIGH</i></b><span class="t">${esc(tm)}</span><span class="more">${esc(a)}<br><strong>Watch:</strong> ${esc(w)}</span></span></button>`).join('');
+$('#events').addEventListener('click', (e) => { const b = e.target.closest('.ev'); if (b) b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'); });
+
+// ---- support FAQ ----
+const Q = [
+  ['Data', 'How does Next Big Fish find ideas?', 'Its Radar scans news, freight, energy, chip and commodity data around the clock and uses AI to flag early supply chain squeezes and booms, with the sources shown. Ideas are speculative research prompts that can be wrong, and they are not financial advice.'],
+  ['Account', 'How do I replay the app tour?', 'Open Settings (the gear at the top), then App tour. The walkthrough covers Shark Earth, Insider Sharks, Next Big Fish, News, alerts and settings, and takes about 30 seconds.'],
+  ['Account', 'How do I get the free week?', 'Join the launch list on our home page with your email. When TickerShark launches, your first week is free. After that it is $19.99 a month, billed through the App Store or Google Play, and you can cancel any time.'],
+  ['Account', 'How does refer a friend work?', 'Open Settings in the app and share your referral code. When a friend subscribes with it, you both get a free month. Each friend counts once.'],
+  ['Account', 'How do I manage or cancel my subscription?', 'Open Settings, then Subscription and billing, and choose Cancel subscription. You may be offered a discounted month ($9.99) first. Subscriptions are handled by Apple or Google Play, so the last step is completed in your Apple ID or Google Play subscription settings.'],
+  ['Account', 'How do I turn notifications on or off?', 'Tap the bell at the top of the app, choose Alert settings, and switch High-impact news, Insider trades or Device alerts on or off. You can also change permission in your device settings.'],
+  ['Data', 'How fast are alerts and data?', 'Data refreshes about once a minute while the app is open, and insider alerts follow public SEC filings, which are often reported a day or more after the trade. Alerts can be delayed or missed, so never rely on one to make a trade.'],
+  ['Data', 'Is TickerShark financial advice?', 'No. TickerShark is for education and discussion only. Nothing in the app is a recommendation to buy or sell any security. Investing involves risk, including loss of principal, so do your own research or speak to a licensed professional.'],
+  ['Data', 'Where does the data come from?', 'Insider trades come from public SEC Form 4 filings. News, calendar dates and market levels come from third-party sources and may be delayed, incomplete or change. Always check the original source.'],
+  ['Data', 'Why are some event times marked to be confirmed?', 'Some central banks do not publish exact times far ahead. We show the date and update the time once it is confirmed.'],
+  ['Shark Earth', 'What does Shark Earth show?', 'News stories placed by the places they mention, active conflicts with a note on market impact, shipping chokepoints, supply hubs, central banks and large earthquakes. Pins are approximate and the map is stylised, not a satellite image.'],
+  ['Shark Earth', 'Where does the conflict and news information come from?', 'From public news sources, with the sources linked on each conflict. Some entries may be out of date and are marked with the date they were last checked.'],
+  ['Shark Earth', 'How do I zoom or find a place?', 'Drag to spin, pinch or use the + and − buttons to zoom, or tap a region such as Middle East or Asia. Tap List to see every pin as text.'],
+  ['Shark Earth', 'The globe is slow or blank.', 'Shark Earth draws the map on your device. Close other apps, turn off low-power mode, and update to the latest version. If it still fails, email us with your device model and app version.'],
+];
+let tab = 'All';
+const drawQ = () => {
+  $('#tabs').innerHTML = ['All', 'Data', 'Shark Earth', 'Account'].map((t) => `<button type="button" aria-pressed="${t === tab}">${t}</button>`).join('');
+  const qs = Q.filter((q) => tab === 'All' || q[0] === tab);
+  $('#sqs').innerHTML = qs.length ? qs.map(([c, q, a]) => `<div class="sq"><h3 style="margin:0 0 6px">${esc(q)}</h3><p>${esc(a)}</p></div>`).join('') : '<p>No matching questions. Email us and we will help.</p>';
+};
+drawQ();
+$('#tabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { tab = b.textContent; drawQ(); } });
+$('#copyEmail').addEventListener('click', async (e) => { try { await navigator.clipboard.writeText('team@tickershark.online'); e.target.textContent = 'Copied'; } catch (_) { e.target.textContent = 'team@tickershark.online'; } });
+
+// ---- dialogs (also opened by #support and #privacy links) ----
+const route = () => { const h = location.hash.slice(1); const d = (h === 'support' || h === 'privacy') && document.getElementById(h); if (d && !d.open) { d.showModal(); d.scrollTop = 0; } };
+document.addEventListener('click', (e) => {
+  const o = e.target.closest('[data-open]'); if (o) { location.hash = o.dataset.open; }
+  if (e.target.closest('[data-close]')) e.target.closest('dialog').close();
+});
+document.querySelectorAll('dialog').forEach((d) => d.addEventListener('close', () => { if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search); }));
+addEventListener('hashchange', route); route();
+
+// ---- launch list (MailerLite list + welcome email + pixels) ----
+let UTM = {}; try { const q = new URLSearchParams(location.search); ['source','medium','campaign','content','term'].forEach((k) => { const v = q.get('utm_' + k); if (v) UTM[k] = v; }); if (Object.keys(UTM).length) sessionStorage.setItem('st_utm', JSON.stringify(UTM)); else UTM = JSON.parse(sessionStorage.getItem('st_utm') || '{}'); } catch (x) {}
+let REF = ''; try { REF = (document.referrer && new URL(document.referrer).hostname) || ''; } catch (x) {}
+$('#form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = e.target, i = $('#email'), m = $('#formMsg'), v = i.value.trim(), hp = f.querySelector('[name=hp]'), bt = f.querySelector('button[type=submit]');
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { m.textContent = 'Please enter a valid email address.'; m.style.color = '#ff8a96'; i.focus(); return; }
+  bt.disabled = true;
+  if (hp && hp.value) { bt.disabled = false; m.style.color = '#7dffb0'; m.textContent = 'You are on the list.'; return; }
+  const mf = new FormData(); mf.append('fields[email]', v); mf.append('ml-submit', '1'); mf.append('anticsrf', 'true');
+  fetch('https://assets.mailerlite.com/jsonp/2867378/forms/206815370095363718/subscribe', { method: 'POST', mode: 'no-cors', body: mf })
+    .then(() => { m.style.color = '#7dffb0'; m.textContent = 'You are on the list. Your free first week is saved for launch.'; i.value = ''; try { localStorage.setItem('st_wl', v); } catch (x) {} try { window.fbq && fbq('track', 'Lead'); } catch (x) {} try { window.rdt && rdt('track', 'Lead'); } catch (x) {} try { window.ttq && (ttq.track('SubmitForm', { content_name: 'launch list' }), ttq.track('CompleteRegistration', { content_name: 'launch list' })); } catch (x) {} })
+    .catch(() => { m.style.color = '#ff8a96'; m.textContent = 'Something went wrong. Please try again.'; })
+    .then(() => { bt.disabled = false; });
+});
+
+// ---- 3D phone scroll story ----
+const story = $('#story'), rig = $('#rig'), phone = $('#phone'), screen = $('#screen'), word = $('#word'), shadow = $('#shadow'), hint = $('#hint');
+const SHOTS = ['img/earth.jpg', 'img/earth.jpg', 'img/insider.jpg', 'img/nbf.jpg', 'img/sonar.jpg', 'img/news.jpg', 'img/news.jpg'];
+const WORDS = ['SWIM SMART', 'SHARK EARTH', 'INSIDER SHARKS', 'NEXT BIG FISH', 'SHARK SONAR', 'NEWS', 'TICKERSHARK'];
+// x as share of half-width, rotations in degrees
+const K = [
+  { x: 0.42, y: 0.02, rx: 10, ry: -28, rz: 6, s: 1 },
+  { x: 0.4, y: 0, rx: 4, ry: -14 + 360, rz: 0, s: 1.05 },
+  { x: -0.42, y: 0, rx: 4, ry: 14 + 720, rz: 0, s: 1.05 },
+  { x: 0.42, y: 0, rx: 4, ry: -14 + 1080, rz: 0, s: 1.05 },
+  { x: -0.42, y: 0, rx: 4, ry: 14 + 1440, rz: 0, s: 1.05 },
+  { x: 0.42, y: 0, rx: 4, ry: -14 + 1800, rz: 0, s: 1.05 },
+  { x: 0, y: -0.14, rx: 12, ry: 180 + 1800, rz: 0, s: 0.66 },
+];
+// thickness: stacked slices
+for (let i = 0; i < 14; i++) { const d = document.createElement('div'); d.className = 'sl' + (i % 3 ? ' edge' : ''); d.style.transform = `translateZ(${-13 + i * 2}px)`; phone.insertBefore(d, phone.firstChild); }
+phone.querySelector('.front').style.transform = 'translateZ(14px)';
+phone.querySelector('.back').style.transform = 'rotateY(180deg) translateZ(14px)';
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const ease = (t) => t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+let drag = null, spin = 0, spinV = 0, tiltX = 0, tiltY = 0, lastShot = '', lastWord = '';
+phone.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, s: spin }; phone.setPointerCapture(e.pointerId); phone.classList.add('drag'); hint.style.opacity = 0; });
+phone.addEventListener('pointermove', (e) => { if (!drag) return; const n = drag.s + (e.clientX - drag.x) * 0.6; spinV = n - spin; spin = n; });
+const up = () => { drag = null; phone.classList.remove('drag'); };
+phone.addEventListener('pointerup', up); phone.addEventListener('pointercancel', up);
+addEventListener('pointermove', (e) => { if (e.pointerType !== 'mouse') return; tiltX = (e.clientY / innerHeight - 0.5) * -10; tiltY = (e.clientX / innerWidth - 0.5) * 14; });
+
+let t0 = performance.now();
+const frame = (now) => {
+  const r = story.getBoundingClientRect();
+  const total = r.height - innerHeight;
+  const p = Math.min(Math.max(-r.top / total, 0), 1) * (K.length - 1);
+  const i = Math.min(Math.floor(p), K.length - 2), f = ease(p - i), a = K[i], b = K[i + 1];
+  const L = (k) => a[k] + (b[k] - a[k]) * f;
+  const narrow = innerWidth < 820;
+  const W = innerWidth / 2, H = innerHeight;
+  const x = narrow ? 0 : L('x') * W, y = (narrow ? -0.17 * H : L('y') * H);
+  const sc = L('s') * Math.min(1, H / 820) * (narrow ? 0.6 : 1);
+  if (!drag) { spin += spinV; spinV *= 0.92; if (Math.abs(spinV) < 0.05) spin *= 0.94; }
+  const idle = reduce.matches ? 0 : Math.sin((now - t0) / 1400) * 6 * (1 - Math.min(p, 1));
+  const ry = L('ry') + spin + idle + (narrow ? 0 : tiltY), rx = L('rx') + (narrow ? 0 : tiltX);
+  rig.style.transform = `translate3d(${x}px,${y}px,0) scale(${sc})`;
+  phone.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${L('rz')}deg)`;
+  shadow.style.transform = `translate(${x}px,${y * 0.2}px) scale(${sc * (1 + Math.abs(Math.sin(ry * Math.PI / 180)) * 0.15)})`;
+  const idx = (p - i) < 0.5 ? i : i + 1;
+  const shot = SHOTS[idx]; if (shot !== lastShot) { screen.src = shot; lastShot = shot; }
+  const wd = WORDS[Math.round(p)]; if (wd !== lastWord) { word.textContent = wd; lastWord = wd; }
+  word.style.opacity = 0.55 - Math.abs(p - Math.round(p)) * 0.9;
+  if (p > 0.15) hint.style.opacity = 0;
+  requestAnimationFrame(frame);
+};
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
