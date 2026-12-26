@@ -107,10 +107,15 @@ nav.top .links a,nav.top .links button{color:#c9d4f5;text-decoration:none;font:6
     <div class="copy">
       <span class="tag">Shark Earth · Insider Sharks · Shark Sonar · Next Big Fish · News</span>
       <h1>Swim<br><span>smart.</span></h1>
-      <p class="lead">See what could move markets before it does. Spin a live 3D globe of world events, follow insider trades from SEC filings, pitch your own trade ideas to the new Shark Sonar research engine, spot the next supply squeezes with the Next Big Fish Radar, and plan around the high-impact news calendar.</p>
-      <div class="offer"><span class="free">FREE</span><span>first week, then $19.99 a month. Exclusive launch deal when you join the list</span></div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#join">Notify me and get a free week</a><a class="btn alt" href="#features">See how it works</a></div>
-      <p style="font-size:14px;color:var(--mut)">Coming soon to iPhone and Android</p>
+      <p class="lead">See what could move markets before it does: a live 3D globe of world events, insider trades from SEC filings, Shark Sonar research on your own trade ideas, and the Next Big Fish Radar for early supply squeezes.</p>
+      <div class="offer"><span class="free">FREE</span><span>first week on either plan, then Basic A$9.99 or Pro A$19.99 a month</span></div>
+      <form id="formTop" class="wl hero-form" name="launch-list-top" method="POST" novalidate>
+        <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <label for="emailTop">Email address<input id="emailTop" name="email" type="email" inputmode="email" required placeholder="you@example.com" autocomplete="email"></label>
+        <button class="btn gold" type="submit">Notify me and get a free week</button>
+      </form>
+      <p class="fine" id="formMsgTop" role="status">Join 50+ investors on the launch list. You'll get your free week at launch and a weekly Shark Sonar story until then. Unsubscribe any time.</p>
+      <p style="font-size:14px;color:var(--mut);margin:0">Coming soon to iPhone. <a href="#features" style="color:var(--cyan)">See how it works</a></p>
     </div>
   </div>
   <div class="chap" id="features"><span id="demo"></span>
@@ -231,7 +236,14 @@ nav.top .links a,nav.top .links button{color:#c9d4f5;text-decoration:none;font:6
 <style>
 .join{display:flex;flex-wrap:wrap;gap:34px;align-items:center;padding:clamp(24px,4vw,44px);border-radius:32px;background:#1a2b7a;border:2px solid #3b55c4;box-shadow:0 14px 0 #0e1850,0 40px 70px #0007}
 .join img{flex:0 1 200px;width:200px;max-width:40%;filter:drop-shadow(0 24px 24px #0008)}
-.join form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.join form,.hero-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.hero-form label{flex:1 1 220px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.hero-form input{height:56px;padding:0 16px;border-radius:14px;border:2px solid #3b55c4;background:#0a1030;color:#fff;font:16px Inter,sans-serif}
+.hero-form .btn{height:56px}
+#top{height:auto;min-height:100vh;padding-top:96px}
+#top .copy{max-width:580px;gap:14px}
+#top .copy h1{font-size:clamp(52px,6.4vw,88px)}
+@media (max-width:700px){#top{padding-top:88px}}
 .join label{flex:1 1 260px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
 .join input{height:56px;padding:0 16px;border-radius:14px;border:2px solid #3b55c4;background:#0a1030;color:#fff;font:16px Inter,sans-serif}
 .fine{margin:0;font-size:13px;color:#c3cdf0}
@@ -243,15 +255,15 @@ nav.top .links a,nav.top .links button{color:#c9d4f5;text-decoration:none;font:6
       <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:14px">
         <h2 style="font-size:clamp(34px,4vw,52px)">Join the list, swim free for a week</h2>
         <p style="margin:0;font-size:17px">Sign up to be notified when TickerShark launches and your first week is on us.</p>
-        <div class="offer" style="background:#0d1438"><span class="free">FREE</span><span>first week, then $19.99 a month. Exclusive launch deal when you join the list</span></div>
+        <div class="offer" style="background:#0d1438"><span class="free">FREE</span><span>first week on either plan, then Basic A$9.99 or Pro A$19.99 a month</span></div>
         <form id="form" class="wl" name="launch-list" method="POST" novalidate>
           <input type="hidden" name="form-name" value="launch-list"><input type="hidden" name="utm"><input type="hidden" name="ref">
           <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <label for="email">Email address<input id="email" name="email" type="email" inputmode="email" required placeholder="you@example.com" autocomplete="email"></label>
           <button class="btn gold" type="submit">Notify me and get a free week</button>
         </form>
-        <p class="fine" id="formMsg" role="status">We only use your email to tell you about launch and apply your free first week. Unsubscribe any time.</p>
-        <p class="fine">Then $19.99 a month, billed through the App Store. Cancel any time. Refer a friend inside the app and earn another free month when they subscribe. One free month per person, and offer terms may change before launch.</p>
+        <p class="fine" id="formMsg" role="status">We'll email you about launch, apply your free first week, and send you one Shark Sonar story a week until launch. Unsubscribe any time.</p>
+        <p class="fine">After your free week, Basic is A$9.99 a month (1 Shark Sonar search a day) and Pro is A$19.99 a month (10 searches a day plus the Next Big Fish Radar), billed through the App Store. Cancel any time. Refer a friend inside the app and earn another free month when they subscribe. One free month per person, and offer terms may change before launch.</p>
       </div>
     </div>
   </div>
@@ -365,10 +377,10 @@ $('#events').addEventListener('click', (e) => { const b = e.target.closest('.ev'
 // ---- support FAQ ----
 const Q = [
   ['Data', 'How does Next Big Fish find ideas?', 'Its Radar scans news, freight, energy, chip and commodity data around the clock and uses AI to flag early supply chain squeezes and booms, with the sources shown. Ideas are speculative research prompts that can be wrong, and they are not financial advice.'],
-  ['Account', 'How do I replay the app tour?', 'Open Settings (the gear at the top), then App tour. The walkthrough covers Shark Earth, Insider Sharks, Next Big Fish, News, alerts and settings, and takes about 30 seconds.'],
-  ['Account', 'How do I get the free week?', 'Join the launch list on our home page with your email. When TickerShark launches, your first week is free. After that it is $19.99 a month, billed through the App Store or Google Play, and you can cancel any time.'],
+  ['Account', 'How do I replay the app tour?', 'Open Settings (the gear at the top), then App tour. The walkthrough covers Shark Earth, Insider Sharks, Shark Sonar, Next Big Fish, News, alerts and settings, and takes about 30 seconds.'],
+  ['Account', 'How do I get the free week?', 'Join the launch list on our home page with your email. When TickerShark launches, your first week is free on either plan. After that, Basic is A$9.99 a month and Pro is A$19.99 a month, billed through the App Store, and you can cancel any time.'],
   ['Account', 'How does refer a friend work?', 'Open Settings in the app and share your referral code. When a friend subscribes with it, you both get a free month. Each friend counts once.'],
-  ['Account', 'How do I manage or cancel my subscription?', 'Open Settings, then Subscription and billing, and choose Cancel subscription. You may be offered a discounted month ($9.99) first. Subscriptions are handled by Apple or Google Play, so the last step is completed in your Apple ID or Google Play subscription settings.'],
+  ['Account', 'How do I manage or cancel my subscription?', 'Open Settings, then Subscription and billing, and choose Cancel subscription. You may be offered a half-price month first. Subscriptions are handled by Apple, so the last step is completed in your Apple ID subscription settings.'],
   ['Account', 'How do I turn notifications on or off?', 'Tap the bell at the top of the app, choose Alert settings, and switch High-impact news, Insider trades or Device alerts on or off. You can also change permission in your device settings.'],
   ['Data', 'How fast are alerts and data?', 'Data refreshes about once a minute while the app is open, and insider alerts follow public SEC filings, which are often reported a day or more after the trade. Alerts can be delayed or missed, so never rely on one to make a trade.'],
   ['Data', 'Is TickerShark financial advice?', 'No. TickerShark is for education and discussion only. Nothing in the app is a recommendation to buy or sell any security. Investing involves risk, including loss of principal, so do your own research or speak to a licensed professional.'],
@@ -401,9 +413,9 @@ addEventListener('hashchange', route); route();
 // ---- launch list (MailerLite list + welcome email + pixels) ----
 let UTM = {}; try { const q = new URLSearchParams(location.search); ['source','medium','campaign','content','term'].forEach((k) => { const v = q.get('utm_' + k); if (v) UTM[k] = v; }); if (Object.keys(UTM).length) sessionStorage.setItem('st_utm', JSON.stringify(UTM)); else UTM = JSON.parse(sessionStorage.getItem('st_utm') || '{}'); } catch (x) {}
 let REF = ''; try { REF = (document.referrer && new URL(document.referrer).hostname) || ''; } catch (x) {}
-$('#form').addEventListener('submit', (e) => {
+[['#form','#email','#formMsg'],['#formTop','#emailTop','#formMsgTop']].forEach(([FS, ES, MS]) => $(FS).addEventListener('submit', (e) => {
   e.preventDefault();
-  const f = e.target, i = $('#email'), m = $('#formMsg'), v = i.value.trim(), hp = f.querySelector('[name=hp]'), bt = f.querySelector('button[type=submit]');
+  const f = e.target, i = $(ES), m = $(MS), v = i.value.trim(), hp = f.querySelector('[name=hp]'), bt = f.querySelector('button[type=submit]');
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { m.textContent = 'Please enter a valid email address.'; m.style.color = '#ff8a96'; i.focus(); return; }
   bt.disabled = true;
   if (hp && hp.value) { bt.disabled = false; m.style.color = '#7dffb0'; m.textContent = 'You are on the list.'; return; }
@@ -412,7 +424,7 @@ $('#form').addEventListener('submit', (e) => {
     .then(() => { m.style.color = '#7dffb0'; m.textContent = 'You are on the list. Your free first week is saved for launch.'; i.value = ''; try { localStorage.setItem('st_wl', v); } catch (x) {} try { window.fbq && fbq('track', 'Lead'); } catch (x) {} try { window.rdt && rdt('track', 'Lead'); } catch (x) {} try { window.ttq && (ttq.track('SubmitForm', { content_name: 'launch list' }), ttq.track('CompleteRegistration', { content_name: 'launch list' })); } catch (x) {} })
     .catch(() => { m.style.color = '#ff8a96'; m.textContent = 'Something went wrong. Please try again.'; })
     .then(() => { bt.disabled = false; });
-});
+}));
 
 // ---- 3D phone scroll story ----
 const story = $('#story'), rig = $('#rig'), phone = $('#phone'), screen = $('#screen'), word = $('#word'), shadow = $('#shadow'), hint = $('#hint');
@@ -469,5 +481,6 @@ const frame = (now) => {
 requestAnimationFrame(frame);
 }
 </script>
+<script>(function(){try{if(new URLSearchParams(location.search).get('weekly')!=='yes')return;var d=document.createElement('div');d.setAttribute('role','status');d.style.cssText='position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:60;max-width:min(92vw,520px);background:#0a1030;border:2px solid #3b55c4;border-radius:14px;padding:14px 18px;color:#fff;font:15px/1.45 Inter,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4)';d.innerHTML='<strong>You\'re in.</strong> The weekly Shark Sonar story will land in your inbox. Unsubscribe any time from any email. <button type="button" aria-label="Close" style="margin-left:8px;background:none;border:0;color:#9fb3ff;font:inherit;cursor:pointer">Close</button>';d.querySelector('button').onclick=function(){d.remove()};document.body.appendChild(d);setTimeout(function(){d.remove()},12000)}catch(e){}})();</script>
 </body>
 </html>
